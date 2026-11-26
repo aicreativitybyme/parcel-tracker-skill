@@ -1,0 +1,12 @@
+{
+  "_note": "Return windows used ONLY when a shop's email gives no return date. 'from' = the day the clock starts. Every date made from here shows as 'about'. Windows differ by country and change often: check them with each shop and change the numbers.",
+  "Amazon":        {"days": 30, "from": "delivered", "sure": false, "how": "Start it in Your Orders, then drop it off where Amazon tells you."},
+  "Zalando":       {"days": 30, "from": "delivered", "sure": false, "how": "Get the return code in the Zalando app or account, then drop the parcel off."},
+  "Zara":          {"days": 30, "from": "shipped",   "sure": false, "how": "Request it in your Zara account, or bring it to a store."},
+  "H&M":           {"days": 30, "from": "delivered", "sure": false, "how": "Register it in your H&M account, or bring it to a store."},
+  "Massimo Dutti": {"days": 30, "from": "shipped",   "sure": false, "how": "Request it in your Massimo Dutti account, or bring it to a store."},
+  "COS":           {"days": 30, "from": "delivered", "sure": false, "how": "Register it in your COS account, then send it back."},
+  "Mango":         {"days": 30, "from": "shipped",   "sure": false, "how": "Request it in your Mango account, or bring it to a store."},
+  "ASOS":          {"days": 28, "from": "delivered", "sure": false, "how": "Book it in your ASOS account, then drop it off."},
+  "Sephora":       {"days": 30, "from": "delivered", "sure": false, "how": "Request it in your Sephora account, then send it back."}
+}
